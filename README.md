@@ -2,7 +2,8 @@
 
 An interactive Power BI dashboard comparing GDP, population and GDP per capita across countries and continents.
 
-![Dashboard](screenshots/dashboard.png)
+<img width="899" height="501" alt="Global Economy" src="https://github.com/user-attachments/assets/a64b147f-2719-4f18-9ebe-3f9e08c597dc" />
+
 
 ## 📌 Objective
 To compare the size of national economies with their population and income per person.
